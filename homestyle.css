@@ -1,0 +1,10 @@
+*{
+    color: yellow;
+    /* background-color: hsl(323, 15%, 32%) */
+}
+body{
+    color: ;
+    background-image: url("./media/bg1.jpg");
+    /* background-size: contain; */
+    background-position: bottom;
+}
